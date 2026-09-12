@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Palette drawn from jofreeman.com: light blue ground, navy type, red women's-liberation button -->
+  <rect width="600" height="900" fill="#99ccff"/>
+
+  <!-- Title -->
+  <text x="300" y="120" text-anchor="middle" fill="#1a1a8c"
+        font-family="Verdana, Arial, Helvetica, sans-serif" font-size="30" letter-spacing="8" font-weight="bold">THE</text>
+  <text x="300" y="185" text-anchor="middle" fill="#1a1a8c"
+        font-family="Verdana, Arial, Helvetica, sans-serif" font-size="56" font-weight="bold">TYRANNY</text>
+  <text x="300" y="235" text-anchor="middle" fill="#1a1a8c"
+        font-family="Verdana, Arial, Helvetica, sans-serif" font-size="30" letter-spacing="8" font-weight="bold">OF</text>
+  <text x="300" y="296" text-anchor="middle" fill="#1a1a8c"
+        font-family="Verdana, Arial, Helvetica, sans-serif" font-size="46" font-weight="bold">STRUCTURELESSNESS</text>
+
+  <!-- Button: cream face with a darker rim -->
+  <circle cx="300" cy="530" r="190" fill="#b3a98f"/>
+  <circle cx="300" cy="526" r="182" fill="#f3ecdc"/>
+
+  <!-- Women's liberation symbol: raised fist inside the Venus sign -->
+  <g transform="translate(300 500)" fill="#cc2222" stroke="#cc2222" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Venus sign -->
+    <circle cx="0" cy="0" r="98" fill="none" stroke-width="18"/>
+    <line x1="0" y1="98" x2="0" y2="170" stroke-width="18"/>
+    <line x1="-42" y1="138" x2="42" y2="138" stroke-width="18"/>
+
+    <!-- Fist -->
+    <g stroke="none">
+      <!-- wrist -->
+      <rect x="-24" y="30" width="48" height="40" rx="6"/>
+      <!-- palm -->
+      <rect x="-46" y="-34" width="92" height="76" rx="14"/>
+      <!-- knuckles -->
+      <circle cx="-33" cy="-36" r="13"/>
+      <circle cx="-11" cy="-40" r="13"/>
+      <circle cx="11" cy="-40" r="13"/>
+      <circle cx="33" cy="-36" r="13"/>
+      <!-- thumb wrapping across the fingers -->
+      <path d="M -46 6 Q -30 -6 -6 -2 Q 22 4 34 18 Q 30 34 10 30 Q -10 26 -30 26 Q -48 24 -46 6 Z"/>
+    </g>
+    <!-- separations between fingers and around the thumb, in the button colour -->
+    <g fill="none" stroke="#f3ecdc" stroke-width="5">
+      <line x1="-22" y1="-46" x2="-22" y2="-10"/>
+      <line x1="0" y1="-50" x2="0" y2="-10"/>
+      <line x1="22" y1="-46" x2="22" y2="-10"/>
+      <path d="M -46 6 Q -30 -6 -6 -2 Q 22 4 34 18"/>
+      <path d="M 34 18 Q 30 34 10 30 Q -10 26 -30 26"/>
+    </g>
+  </g>
+
+  <!-- Author -->
+  <text x="300" y="790" text-anchor="middle" fill="#1a1a8c"
+        font-family="Verdana, Arial, Helvetica, sans-serif" font-size="44" font-weight="bold">Jo Freeman</text>
+  <text x="300" y="836" text-anchor="middle" fill="#1a1a8c"
+        font-family="Verdana, Arial, Helvetica, sans-serif" font-size="24" font-style="italic">aka Joreen</text>
+</svg>
